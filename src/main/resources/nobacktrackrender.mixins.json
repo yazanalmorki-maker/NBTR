@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.nobacktrack.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["BacktrackRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

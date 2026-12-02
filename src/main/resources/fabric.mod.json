@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "nobacktrackrender",
+  "version": "${version}",
+  "name": "No Backtrack Render",
+  "description": "Removes the backtrack rendering (ghosts/hitboxes) from PingSync. Everything else in PingSync keeps working.",
+  "environment": "client",
+  "mixins": ["nobacktrackrender.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "backtrack": "*"
+  }
+}
